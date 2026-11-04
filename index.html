@@ -11,7 +11,7 @@ h1{font-size:1.7rem;margin-bottom:4px}h2{font-size:1.1rem;margin-top:28px}.d{col
 </head>
 <body>
 <h1>WakaBack Privacy Policy</h1>
-<p class="d">Sabigo Connect Technologies · Last updated 3 November 2026</p>
+<p class="d">Sabigo Connect Technologies · Last updated 4 November 2026</p>
 
 <p>WakaBack records routes you choose to record so you can replay them and follow them back. This policy explains what the app does with your information.</p>
 
@@ -25,7 +25,13 @@ h1{font-size:1.7rem;margin-bottom:4px}h2{font-size:1.1rem;margin-top:28px}.d{col
 <p>WakaBack may show sponsored messages from businesses on the Trips and Replay screens, marked "Sponsored". To pick messages for your country, the app reads the country from your phone's time zone and language settings. It does not use your GPS location for this, and nothing about you is sent to advertisers. Sponsored messages are never shown while WakaBack is guiding you. You can hide them with the ✕ button, and Premium members don't see them.</p>
 
 <h2>Sharing</h2>
-<p>If you tap Share or Share where I am, WakaBack writes a message containing that route and where it ends (or where you are now). It goes only to the people you choose, through SMS, WhatsApp or another app you pick. The route is stored in the part of the link after "#", which web browsers do not send to any server, so we never receive it.</p>
+<p>If you tap Share or Share where I am, WakaBack writes a message containing that route and where it ends (or where you are now). It goes only to the people you choose, through SMS, WhatsApp or another app you pick. The route is stored in the part of the link after "#", which web browsers do not send to any server, so we never receive it. If a trip has a note, it is left out unless you tick "Include my note" for that message.</p>
+
+<h2>Trip notes</h2>
+<p>You can add a short note to any trip (for example landmarks or who you met). Notes are saved on your phone with the trip. With Premium they are backed up to your account with the trip, and notes on Hidden trips are encrypted with your private password like the rest of the trip. A note is only sent to someone if you tick "Include my note" when you share a trip, tell family you arrived, or send SOS.</p>
+
+<h2>App lock</h2>
+<p>If you turn on App lock, your 4-digit PIN and your recovery code are stored only on your phone, in scrambled (hashed) form. It is never sent to us. If you have Premium and forget your PIN, you can remove it by typing your account password, which is checked by Firebase.</p>
 
 <h2>Emergency contacts and SOS</h2>
 <p>Emergency contacts you add are saved only on your phone. When you tap SOS or choose to tell family you've arrived, WakaBack prepares a text message with your location for you to send from your own messages app. WakaBack never sends text messages by itself, and we never receive your contacts or messages. With Premium, SOS also creates a live link and emails the family addresses you saved (see below). WakaBack is not an emergency service: in danger, call 112.</p>
@@ -37,11 +43,11 @@ h1{font-size:1.7rem;margin-bottom:4px}h2{font-size:1.1rem;margin-top:28px}.d{col
 <p>Premium uses Google Firebase (servers run by Google) to store the following. You can delete all of it at any time.</p>
 <ul>
 <li><b>Account:</b> your email address and a password (stored securely by Firebase; we can't see it).</li>
-<li><b>Online backup:</b> copies of your trips and voice recordings, so you can restore them on a new phone. Only you can access them.</li>
+<li><b>Online backup:</b> copies of your trips, their notes and voice recordings, so you can restore them on a new phone. Only you can access them.</li>
 <li><b>Live trips:</b> only while you choose to share a trip live (or press SOS with Premium), your location, the name you chose, your expected arrival time and, if you choose, your voice recording are sent to our servers so the people you give the link to can see and hear them. Anyone with the link can open it, so share it only with people you trust. You can stop sharing at any time.</li>
 <li><b>Family alert emails:</b> email addresses you add in Premium settings, and addresses people enter with "Notify me" on a live trip page. We use them only to email about that trip (SOS, late, no update, arrived).</li>
 <li><b>How long we keep live trips:</b> 7 days after a trip is ended; 30 days after the last update if a trip is never ended (so family have time to find you). Then the location, points and voice are deleted automatically.</li>
-<li><b>Private trips:</b> trips you hide are encrypted on your phone with a private password that only you know, before anything is stored or backed up. We store only the locked (encrypted) data and can't read it. If you choose "Let WakaBack help me recover", we also keep a spare copy of the key that unlocks your Private trips, itself locked in our server's safe, and release it only after you confirm a reset from your account email and wait 7 days; we email you a warning with a link to cancel. If you choose "Only me", we keep no spare key, and if you lose both your private password and your recovery code, your Private trips can't be recovered by anyone.</li>
+<li><b>Hidden trips:</b> trips you hide (with their notes and voice) are encrypted on your phone with a private password that only you know, before anything is stored or backed up. We store only the locked (encrypted) data and can't read it. If you choose "Let WakaBack help me recover", we also keep a spare copy of the key that unlocks your Hidden trips, itself locked in our server's safe, and release it only after you confirm a reset from your account email and wait 7 days; we email you a warning with a link to cancel. If you choose "Only me", we keep no spare key, and if you lose both your private password and your recovery code, your Hidden trips can't be recovered by anyone.</li>
 <li><b>Payments</b> are handled by Google Play or the App Store, with RevenueCat recording whether your account has Premium. We never see your card details.</li>
 <li><b>Law enforcement:</b> we may share stored live-trip data if the law requires it, for example to help find a missing person.</li>
 </ul>
